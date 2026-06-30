@@ -1,10 +1,9 @@
 # Hi there! 👋 I'm Andrey Kondratov
 Software Engineer with fullstack capabilities, specializing in Vue.js ecosystem and modern web development.
 
-## 🔭 Currently Working On
+## 🔭 My contributions
 
 - **[Deployment approvals: Rejected user is now not shown in "approved by" column](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/222610)** — fixing the "Approved By" column in GitLab to exclude users who rejected a deployment, removing misleading avatars and improving the deployment timeline
-- **[Deployment start toasts for manual actions and rollback](https://gitlab.com/gitlab-org/gitlab/-/merge_requests/223475)** — adding toast notifications with "View job" links when users trigger manual deploy or rollback actions in GitLab environments
 
 ## 🛠 Tech Stack
 
